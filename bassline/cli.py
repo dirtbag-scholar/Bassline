@@ -40,6 +40,7 @@ def build_parser() -> argparse.ArgumentParser:
                         help="for images/PDFs: force OCR of tab text or OMR of standard notation")
     common.add_argument("--format", choices=["text", "json"], default="text")
     common.add_argument("-o", "--output", type=Path, help="write to a file instead of stdout")
+    common.add_argument("--debug", action="store_true", help="show the full traceback on errors")
 
     conv = sub.add_parser("convert", parents=[common], help="produce bass tab (plus analysis)")
     conv.add_argument("--mode", choices=MODES, default="auto",
@@ -69,7 +70,15 @@ def main(argv: list[str] | None = None) -> int:
                           max_fret=args.max_fret, simplify=args.simplify, width=args.width)
         result = convert_file(args.input, args.time, _input_tuning(args.input_tuning), args.notation, **kwargs)
     except (ValueError, RuntimeError, FileNotFoundError, NotImplementedError) as exc:
+        if args.debug:
+            raise
         print(f"bassline: error: {exc}", file=sys.stderr)
+        if "binary incompatibility" in str(exc) or "numpy.dtype size changed" in str(exc):
+            print("bassline: hint: your installed NumPy doesn't match a compiled library. "
+                  "Run: pip install --upgrade \"numpy>=2\"  (inside your virtual environment)",
+                  file=sys.stderr)
+        else:
+            print("bassline: run again with --debug for the full traceback", file=sys.stderr)
         return 1
 
     if args.format == "json":

@@ -13,7 +13,7 @@ dependencies = []
 
 [project.optional-dependencies]
 pdf = ["pdfplumber>=0.10", "pypdfium2>=4"]
-ocr = ["pytesseract>=0.3.10", "Pillow>=10", "numpy>=1.24"]
+ocr = ["pytesseract>=0.3.10", "Pillow>=10", "numpy>=2"]
 gp = ["pyguitarpro>=0.9"]
 omr = ["oemer"]
 all = ["bassline[pdf,ocr,gp]"]

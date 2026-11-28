@@ -24,7 +24,7 @@ def load(path: str | Path, beats_per_measure: float = 4.0, tuning: list[int] | N
     """
     p = Path(path)
     if not p.exists():
-        raise FileNotFoundError(p)
+        raise FileNotFoundError(f"file not found: {p}")
     suffix = p.suffix.lower()
     if suffix == ".pdf":
         return parse_pdf(p, beats_per_measure, tuning, notation)
