@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bassline"
+version = "0.1.0"
+description = "Transcribe guitar tabs, chord charts and sheet music into bass tab, with key, chord progression and structure analysis."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = []
+
+[project.optional-dependencies]
+pdf = ["pdfplumber>=0.10", "pypdfium2>=4"]
+ocr = ["pytesseract>=0.3.10", "Pillow>=10", "numpy>=1.24"]
+gp = ["pyguitarpro>=0.9"]
+omr = ["oemer"]
+all = ["bassline[pdf,ocr,gp]"]
+dev = ["pytest>=7", "reportlab>=4", "bassline[all]"]
+
+[project.scripts]
+bassline = "bassline.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["bassline*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

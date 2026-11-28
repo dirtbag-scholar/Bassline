@@ -1,0 +1,13 @@
+Blue Porch (example chord chart)
+
+[Verse]
+| F  | Dm | Bb | C  |
+| F  | Dm | Bb | C  |
+
+[Chorus]
+| Bb | C  | F  | Dm |
+| Bb | C  | F  | %  |
+
+[Verse]
+| F  | Dm | Bb | C  |
+| F  | Dm | Bb | C  |

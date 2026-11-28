@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<score-partwise version="3.1">
+  <work><work-title>Little Waltz (example)</work-title></work>
+  <part-list><score-part id="P1"><part-name>Piano</part-name></score-part></part-list>
+  <part id="P1">
+    <measure number="1">
+      <attributes><divisions>1</divisions><key><fifths>1</fifths></key>
+        <time><beats>3</beats><beat-type>4</beat-type></time></attributes>
+      <harmony><root><root-step>G</root-step></root><kind>major</kind></harmony>
+      <note><pitch><step>G</step><octave>4</octave></pitch><duration>1</duration></note>
+      <note><pitch><step>B</step><octave>4</octave></pitch><duration>1</duration></note>
+      <note><pitch><step>D</step><octave>5</octave></pitch><duration>1</duration></note>
+      <backup><duration>3</duration></backup>
+      <note><pitch><step>G</step><octave>2</octave></pitch><duration>3</duration></note>
+    </measure>
+    <measure number="2">
+      <harmony><root><root-step>C</root-step></root><kind>major</kind></harmony>
+      <note><pitch><step>C</step><octave>5</octave></pitch><duration>1</duration></note>
+      <note><pitch><step>E</step><octave>5</octave></pitch><duration>1</duration></note>
+      <note><pitch><step>G</step><octave>5</octave></pitch><duration>1</duration></note>
+      <backup><duration>3</duration></backup>
+      <note><pitch><step>C</step><octave>3</octave></pitch><duration>3</duration></note>
+    </measure>
+    <measure number="3">
+      <harmony><root><root-step>D</root-step></root><kind>dominant</kind></harmony>
+      <note><pitch><step>D</step><octave>5</octave></pitch><duration>1</duration></note>
+      <note><pitch><step>F</step><alter>1</alter><octave>4</octave></pitch><duration>1</duration></note>
+      <note><pitch><step>A</step><octave>4</octave></pitch><duration>1</duration></note>
+      <backup><duration>3</duration></backup>
+      <note><pitch><step>D</step><octave>3</octave></pitch><duration>3</duration></note>
+    </measure>
+    <measure number="4">
+      <harmony><root><root-step>G</root-step></root><kind>major</kind></harmony>
+      <note><pitch><step>G</step><octave>4</octave></pitch><duration>3</duration></note>
+      <backup><duration>3</duration></backup>
+      <note><pitch><step>G</step><octave>2</octave></pitch><duration>3</duration></note>
+    </measure>
+  </part>
+</score-partwise>
